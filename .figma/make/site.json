@@ -1,0 +1,11 @@
+{
+  "title": "Mugilarasu",
+  "description": "Creates responsive websites that adapt seamlessly to all devices, enabling users to build professional, mobile-friendly online experiences easily.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
